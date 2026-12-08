@@ -5,13 +5,14 @@
 [![Stars](https://img.shields.io/github/stars/gordonowusuboateng/gadms?style=social)](https://github.com/gordonowusuboateng/gadms/stargazers) [![Issues](https://img.shields.io/github/issues/gordonowusuboateng/gadms)](https://github.com/gordonowusuboateng/gadms/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/gordonowusuboateng/gadms)](https://github.com/gordonowusuboateng/gadms/pulls) [![Last commit](https://img.shields.io/github/last-commit/gordonowusuboateng/gadms)](https://github.com/gordonowusuboateng/gadms/commits/main)
 
 
-**Gordon Owusu Boateng<sup>1</sup>, Qian Dong<sup>1</sup>, Dongyao Jia<sup>1</sup>, Xiansheng Guo<sup>2</sup>, Azzam Mourad<sup>3</sup>, Hadi Otrok<sup>4</sup>, Nirwan Ansari<sup>5</sup>**
+**Gordon Owusu Boateng<sup>1</sup>, Qian Dong<sup>1</sup>, Haonan Si<sup>2</sup>, Dongyao Jia<sup>1</sup>, Xiansheng Guo<sup>3</sup>, Azzam Mourad<sup>4</sup>, Hadi Otrok<sup>5</sup>, Nirwan Ansari<sup>6</sup>**
 
 1. Academy of AI and Advanced Technology, Xi'an Jiaotong-Liverpool University, Suzhou, 215123, China.
-2. School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, 611731, China.
-3. Department of Computer Science, Khalifa University, Abu Dhabi, UAE.
-4. Center of Cyber-Pyhsical Systems, Department of Computer Science, Khalifa University, Abu Dhabi, UAE.
-5. Advanced Networking Lab, Department of Electrical and Computer Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA.
+2. Department of Electronic Engineering, Tsinghua University, Beijing, 100084, China.
+3. School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, 611731, China.
+4. Department of Computer Science, Khalifa University, Abu Dhabi, UAE.
+5. Center of Cyber-Pyhsical Systems, Department of Computer Science, Khalifa University, Abu Dhabi, UAE.
+6. Advanced Networking Lab, Department of Electrical and Computer Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA.
 
 **Corresponding author:** Gordon Owusu Boateng ([Gordon.Boateng@xjtlu.edu.cn](mailto:Gordon.Boateng@xjtlu.edu.cn))
 
@@ -281,7 +282,7 @@ Please cite the accompanying survey if it supports your research:
 ```bibtex
 @misc{boateng2026gadms,
   title  = {A Survey on Generative Autonomous Driving Models: Foundations, Taxonomy, and Convergence},
-  author = {Boateng, Gordon Owusu and Dong, Qian and Jia, Dongyao and Guo, Xiansheng and Mourad, Azzam and Otrok, Hadi and Ansari, Nirwan},
+  author = {Boateng, Gordon Owusu and Dong, Qian and Si, Haonan and Jia, Dongyao and Guo, Xiansheng and Mourad, Azzam and Otrok, Hadi and Ansari, Nirwan},
   year   = {2026},
   note   = {Manuscript}
 }
